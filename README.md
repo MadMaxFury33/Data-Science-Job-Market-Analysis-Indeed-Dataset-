@@ -62,7 +62,7 @@ Fields include:
 
 ---
 
-## 📈 Example Analysis Table
+## 📈 Analysis Table
 
 | Role | Top Skills | Avg Salary | Demand |
 |------|------------|------------|--------|
