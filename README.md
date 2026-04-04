@@ -1,5 +1,3 @@
-
-
 # 📊 Data Science Job Market Analysis (Indeed Dataset)
 
 ## 🚀 Overview
@@ -61,6 +59,35 @@ Fields include:
 - AWS PartyRock (prompt-based analysis)  
 
 ---
+## 📸 Analysis Report Images
+
+### Part 1
+![Part 1 Analysis](job%20analysis%20screenshots/part1.png)
+
+### Part 2
+![Part 2 Analysis](job%20analysis%20screenshots/part2.png)
+
+### Part 3
+![Part 3 Analysis](job%20analysis%20screenshots/part3.png)
+
+### Part 3.1
+![Part 3.1 Analysis](job%20analysis%20screenshots/part3.1.png)
+
+### Part 4
+![Part 4 Analysis](job%20analysis%20screenshots/part4.png)
+
+### Part 5
+![Part 5 Analysis](job%20analysis%20screenshots/part5.png)
+
+### Part 6
+![Part 6 Analysis](job%20analysis%20screenshots/part6.png)
+
+### Part 7
+![Part 7 Analysis](job%20analysis%20screenshots/part7.png)
+
+### Part 8
+![Part 8 Analysis](job%20analysis%20screenshots/part8.png)
+---
 
 ## 📈 Analysis Table
 
@@ -96,6 +123,5 @@ This project helps:
 ---
 
 ## 📌 Author
-Prajwal Mahanawar  
+**Prajwal Mahanawar**  
 MSc Data Science | AI & Analytics Enthusiast
-
